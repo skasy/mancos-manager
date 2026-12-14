@@ -6,4 +6,4 @@ crons = ["0 7,8 * * MON"]
 [[d1_databases]]
 binding = "DB"
 database_name = "mancos-manager"
-database_id = "REEMPLAZAR_ID_D1"
+database_id = "22007340-c1e5-4b94-925d-37cd31b65292"
